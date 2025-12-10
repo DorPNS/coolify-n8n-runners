@@ -1,4 +1,4 @@
-FROM n8nio/runners:1.121.0  # version must match your n8n image tag
+FROM n8nio/runners:1.122.5
 
 USER root
 
